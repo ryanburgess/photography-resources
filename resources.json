@@ -7,11 +7,25 @@
     "notes": "A full episode following Platon’s portrait practice and his focus on simplicity, connection, and storytelling."
   },
   {
+    "id": "alec-soth-on-filmmaking-and-photography-2-sequen-d24e33c8",
+    "category": "videos",
+    "title": "Alec Soth: On Filmmaking and Photography #2 (Sequencing)",
+    "url": "https://www.youtube.com/watch?v=b6gGF0nAORc",
+    "notes": "Alec Soth uses examples from photobooks to explain how the order of images changes the story they tell."
+  },
+  {
     "id": "253c6943-cc1e-41aa-82b3-bb403759a1a5",
     "category": "courses",
     "title": "Annie Leibovitz Teaches Photography",
     "url": "https://www.masterclass.com/classes/annie-leibovitz-teaches-photography",
     "notes": "A MasterClass course on portraiture, developing concepts, working with subjects, natural light, and post-production."
+  },
+  {
+    "id": "2ba8f2ad-69d0-4b34-9608-d558a383c2dc",
+    "category": "videos",
+    "title": "Avedon",
+    "url": "https://www.netflix.com/title/83018004",
+    "notes": "An inspiring documentary about Richard Avedon, offering a look into the work and creative approach of a successful photographer."
   },
   {
     "id": "672d4578-e092-4f28-bc28-037d4314e472",
@@ -35,6 +49,13 @@
     "notes": "A vivid survey of Fred Herzog’s pioneering color street photography and his distinctive view of mid-century Vancouver."
   },
   {
+    "id": "8eb3d02e-3a7c-4202-94e7-9194c4ece040",
+    "category": "tools",
+    "title": "Golden hour calculator (Pocket Colorist)",
+    "url": "https://colorist.legen.uk/tools/golden-hour",
+    "notes": "Free golden hour, blue hour, sunrise and sunset times for any city and date, with a chart of the sun's height that shows why golden hour is short near the equator and long far from it. Computed in the browser from NOAA's published formulas; no location permission, account or ads. Owner-submitted; the site also announces an upcoming paid iPhone camera app."
+  },
+  {
     "id": "6d5822bd-e44f-4740-b70f-e535d44ee12a",
     "category": "courses",
     "title": "Jimmy Chin Teaches Adventure Photography",
@@ -47,6 +68,13 @@
     "title": "Light: Science & Magic",
     "url": "https://www.routledge.com/Light--Science--Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
     "notes": "A practical guide to understanding how light behaves and using it intentionally, with examples for solving photographic lighting challenges."
+  },
+  {
+    "id": "b830e7d7-689b-4034-8535-97f8bc9d4f94",
+    "category": "rules-of-thumb",
+    "title": "Looney 11 rule",
+    "url": "https://en.wikipedia.org/wiki/Looney_11_rule",
+    "notes": "Sunny 16 for the Moon: f/11 at a shutter speed of 1/ISO. Moon shots often come out as a bright, featureless disc; this keeps the surface detail."
   },
   {
     "id": "cb1d8f48-f2c0-4faa-a2a0-c565c997b3bd",
@@ -63,11 +91,25 @@
     "notes": "A conversation with Dawn Eagleton about creating candid street portraits and capturing authentic, unguarded moments."
   },
   {
+    "id": "6025aab8-d97a-45a2-b908-b0921915806d",
+    "category": "youtube",
+    "title": "Paulie B",
+    "url": "https://www.youtube.com/@PaulieB",
+    "notes": "Street photography videos and the Walkie Talkie series, featuring photo walks and conversations about photographers’ approach, process, and ways of seeing."
+  },
+  {
     "id": "e7c4c893-f6a8-4ff0-a03e-2c45492c3845",
     "category": "articles",
     "title": "PetaPixel",
     "url": "https://petapixel.com/",
     "notes": "A great photography news and review site for keeping up with new gear and the industry."
+  },
+  {
+    "id": "3aa3bc25-e99a-440d-a09c-41ffe5131e1a",
+    "category": "youtube",
+    "title": "Peter McKinnon",
+    "url": "https://www.youtube.com/@PeterMcKinnon",
+    "notes": "Photography and filmmaking tutorials, editing walkthroughs, and creative inspiration for making stronger images."
   },
   {
     "id": "34c94812-968e-4c12-b82b-78dd1737c991",
@@ -77,6 +119,13 @@
     "notes": "A photography planning app for predicting the position of the Sun, Moon, and Milky Way, scouting locations, and calculating technical details before a shoot."
   },
   {
+    "id": "fc5b1283-b0de-4d25-824d-9d6bb4a818c9",
+    "category": "podcasts",
+    "title": "Portraits of an Artist",
+    "url": "https://portraitsofanartist.com/",
+    "notes": "Ryan Burgess talks with artists across disciplines about how they make work, find inspiration, and build a creative life. For photographers and anyone curious about how other creatives think and work."
+  },
+  {
     "id": "0fe4ecf3-540e-450b-8915-8319281f9bf8",
     "category": "photo-books",
     "title": "Saul Leiter: The Centennial Retrospective",
@@ -84,18 +133,39 @@
     "notes": "A wide-ranging retrospective of Saul Leiter’s color, black-and-white, fashion, and painted work."
   },
   {
+    "id": "9954c071-b622-4a14-9f4c-9aa9ec19c059",
+    "category": "youtube",
+    "title": "Sean Tucker",
+    "url": "https://www.youtube.com/@seantuck",
+    "notes": "Thoughtful photography tutorials, creative philosophy, and conversations about light, storytelling, and developing a personal visual voice."
+  },
+  {
+    "id": "c283e149-0c3f-4db9-8dc6-0afe9ada776d",
+    "category": "books",
+    "title": "Shoot Like Wes",
+    "url": "https://quarto.com/books/9780711296800/shoot-like-wes",
+    "notes": "A practical, beginner-friendly guide to Wes Anderson-inspired compositions that encourages you to think about the reasoning behind each shot. Useful at any level for exploring a different approach and perspective."
+  },
+  {
+    "id": "e6fc9298-d78b-46c0-be2b-7b7804fc0afb",
+    "category": "tools",
+    "title": "Stunna Photo Tools",
+    "url": "https://stunna-app.com/tools",
+    "notes": "Free browser photo filters, photo booth frames and a photo strip maker for trying film and digicam looks on existing photos. Images are processed locally; no account or watermark, with 20 MB inputs and exports up to 3000 px. Owner-submitted; the site also promotes a separate mobile AI editor with optional paid Pro access."
+  },
+  {
+    "id": "24107079-6e41-4e09-be27-97c8c2a8e249",
+    "category": "rules-of-thumb",
+    "title": "Sunny 16 rule",
+    "url": "https://en.wikipedia.org/wiki/Sunny_16_rule",
+    "notes": "Exposure without a light meter: in direct sun, use f/16 at a shutter speed of 1/ISO (1/125 s at ISO 100). In dimmer light, keep the shutter speed and open up: f/11 slight overcast, f/8 overcast, f/5.6 heavy overcast, f/4 open shade or sunset."
+  },
+  {
     "id": "tales-by-light-f4d656df",
     "category": "videos",
     "title": "Tales by Light",
     "url": "https://www.netflix.com/title/80133187",
     "notes": "This Netflix documentary series follows photographers and filmmakers as they travel the world, capturing indelible images of people, places, creatures, and cultures."
-  },
-  {
-    "id": "fc5b1283-b0de-4d25-824d-9d6bb4a818c9",
-    "category": "podcasts",
-    "title": "Portraits of an Artist",
-    "url": "https://portraitsofanartist.com/",
-    "notes": "Ryan Burgess talks with artists across disciplines about how they make work, find inspiration, and build a creative life. For photographers and anyone curious about how other creatives think and work."
   },
   {
     "id": "260be3bd-71d1-4d33-a40c-eea3aba9e597",
@@ -173,68 +243,5 @@
     "title": "Vivian Maier: The Color Work",
     "url": "https://www.amazon.com/dp/0062795570/?tag=frontendhappy-20",
     "notes": "A revealing collection of Vivian Maier’s color photographs that expands the familiar view of her street photography."
-  },
-  {
-    "id": "6025aab8-d97a-45a2-b908-b0921915806d",
-    "category": "youtube",
-    "title": "Paulie B",
-    "url": "https://www.youtube.com/@PaulieB",
-    "notes": "Street photography videos and the Walkie Talkie series, featuring photo walks and conversations about photographers’ approach, process, and ways of seeing."
-  },
-  {
-    "id": "e6fc9298-d78b-46c0-be2b-7b7804fc0afb",
-    "category": "tools",
-    "title": "Stunna Photo Tools",
-    "url": "https://stunna-app.com/tools",
-    "notes": "Free browser photo filters, photo booth frames and a photo strip maker for trying film and digicam looks on existing photos. Images are processed locally; no account or watermark, with 20 MB inputs and exports up to 3000 px. Owner-submitted; the site also promotes a separate mobile AI editor with optional paid Pro access."
-  },
-  {
-    "id": "24107079-6e41-4e09-be27-97c8c2a8e249",
-    "category": "rules-of-thumb",
-    "title": "Sunny 16 rule",
-    "url": "https://en.wikipedia.org/wiki/Sunny_16_rule",
-    "notes": "Exposure without a light meter: in direct sun, use f/16 at a shutter speed of 1/ISO (1/125 s at ISO 100). In dimmer light, keep the shutter speed and open up: f/11 slight overcast, f/8 overcast, f/5.6 heavy overcast, f/4 open shade or sunset."
-  },
-  {
-    "id": "b830e7d7-689b-4034-8535-97f8bc9d4f94",
-    "category": "rules-of-thumb",
-    "title": "Looney 11 rule",
-    "url": "https://en.wikipedia.org/wiki/Looney_11_rule",
-    "notes": "Sunny 16 for the Moon: f/11 at a shutter speed of 1/ISO. Moon shots often come out as a bright, featureless disc; this keeps the surface detail."
-  },
-  {
-    "id": "3aa3bc25-e99a-440d-a09c-41ffe5131e1a",
-    "category": "youtube",
-    "title": "Peter McKinnon",
-    "url": "https://www.youtube.com/@PeterMcKinnon",
-    "notes": "Photography and filmmaking tutorials, editing walkthroughs, and creative inspiration for making stronger images."
-  },
-  {
-    "id": "9954c071-b622-4a14-9f4c-9aa9ec19c059",
-    "category": "youtube",
-    "title": "Sean Tucker",
-    "url": "https://www.youtube.com/@seantuck",
-    "notes": "Thoughtful photography tutorials, creative philosophy, and conversations about light, storytelling, and developing a personal visual voice."
-  },
-  {
-    "id": "2ba8f2ad-69d0-4b34-9608-d558a383c2dc",
-    "category": "videos",
-    "title": "Avedon",
-    "url": "https://www.netflix.com/title/83018004",
-    "notes": "An inspiring documentary about Richard Avedon, offering a look into the work and creative approach of a successful photographer."
-  },
-  {
-    "id": "c283e149-0c3f-4db9-8dc6-0afe9ada776d",
-    "category": "books",
-    "title": "Shoot Like Wes",
-    "url": "https://quarto.com/books/9780711296800/shoot-like-wes",
-    "notes": "A practical, beginner-friendly guide to Wes Anderson-inspired compositions that encourages you to think about the reasoning behind each shot. Useful at any level for exploring a different approach and perspective."
-  },
-  {
-    "id": "8eb3d02e-3a7c-4202-94e7-9194c4ece040",
-    "category": "tools",
-    "title": "Golden hour calculator (Pocket Colorist)",
-    "url": "https://colorist.legen.uk/tools/golden-hour",
-    "notes": "Free golden hour, blue hour, sunrise and sunset times for any city and date, with a chart of the sun's height that shows why golden hour is short near the equator and long far from it. Computed in the browser from NOAA's published formulas; no location permission, account or ads. Owner-submitted; the site also announces an upcoming paid iPhone camera app."
   }
 ]
