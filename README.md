@@ -33,6 +33,9 @@ A community-curated collection of useful photography links. Every addition is re
 - [Avedon](https://www.netflix.com/title/83018004) — An inspiring documentary about Richard Avedon, offering a look into the work and creative approach of a successful photographer\.
 - [Finding Vivian Maier \(2013\)](https://findingvivianmaier.com/) — A documentary exploring Vivian Maier’s life and the discovery of her extensive photographic archive\.
 - [Lindsay Adler: Slice of Light with V\-Flats](https://www.youtube.com/watch?v=VjKohZxuBxw) — A studio demonstration of using two V\-flats and one hard light to carve a narrow beam across a portrait\.
+- [Alec Soth: On Filmmaking and Photography \#2 \(Sequencing\)](https://www.youtube.com/watch?v=b6gGF0nAORc) — Alec Soth uses examples from photobooks to explain how the order of images changes the story they tell\.
+- [Avedon](https://www.netflix.com/title/83018004) — An inspiring documentary about Richard Avedon, offering a look into the work and creative approach of a successful photographer\.
+- [David Fincher: And the Other Way Is Wrong](https://www.youtube.com/watch?v=QPAloq5MCUA) — A breakdown of how David Fincher uses camera placement, movement, and restraint to shape what an audience feels\.
 - [Making Candid Portraits in Street Photography \(feat\. Dawn Eagleton\)](https://www.youtube.com/watch?v=qcXt3b6Xvr8) — A conversation with Dawn Eagleton about creating candid street portraits and capturing authentic, unguarded moments\.
 - [Tales by Light](https://www.netflix.com/title/80133187) — This Netflix documentary series follows photographers and filmmakers as they travel the world, capturing indelible images of people, places, creatures, and cultures\.
 
