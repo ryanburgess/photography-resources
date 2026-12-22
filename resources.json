@@ -12,7 +12,7 @@
     "title": "Akira Kurosawa: Composing Movement",
     "url": "https://www.youtube.com/watch?v=doaQC-S8de8",
     "notes": "Every Frame a Painting shows how motion inside the frame, from weather to groups of people, can guide the eye and tell a story."
-},
+  },
   {
     "id": "alec-soth-on-filmmaking-and-photography-2-sequen-d24e33c8",
     "category": "videos",
@@ -264,5 +264,12 @@
     "title": "Vivian Maier: The Color Work",
     "url": "https://www.amazon.com/dp/0062795570/?tag=frontendhappy-20",
     "notes": "A revealing collection of Vivian Maier’s color photographs that expands the familiar view of her street photography."
+  },
+  {
+    "id": "4b0b11eb-b786-49ce-b93a-a6c9946b2753",
+    "category": "tools",
+    "title": "Video Thumbnail & Poster Contrast Checker (SpokesX)",
+    "url": "https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker",
+    "notes": "Free browser checker for testing text readability and Porter-Duff gradient scrim contrast over still frames and thumbnails using IEC 61966-2-1 sRGB luminance, local image eyedropper sampling, and 16:9, 4:5, 1:1, and 9:16 crop safe-zone previews. Runs locally in the browser with no file uploads, account, or ads. Owner-submitted; the site also offers a separate paid AI spokesperson video studio."
   }
 ]
